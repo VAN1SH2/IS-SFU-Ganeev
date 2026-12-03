@@ -6,7 +6,7 @@ namespace ConsoleApp1
 {
     public class LearningObjectivesParser
     {
-        private List<string> parts;
+
         private List<string> CreateWords(string str)
         {
             List<string> parts = str.Split('\"').ToList();
